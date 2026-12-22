@@ -1,5 +1,12 @@
 # FolderTrail
 
+[![Build](https://github.com/dipjyotisikder/folder-trail/actions/workflows/dotnet.yml/badge.svg)](https://github.com/dipjyotisikder/folder-trail/actions/workflows/dotnet.yml)
+[![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4)](#download-and-run)
+[![.NET 10](https://img.shields.io/badge/.NET-10-512BD4)](https://dotnet.microsoft.com)
+[![Avalonia](https://img.shields.io/badge/UI-Avalonia-8b44ac)](https://avaloniaui.net)
+[![100% local](https://img.shields.io/badge/data-100%25%20local-0f766e)](#privacy)
+[![License: MIT](https://img.shields.io/badge/license-MIT-0f766e)](LICENSE)
+
 A Windows desktop app that keeps a **change journal** for folders you choose: what was created, modified,
 deleted or renamed, and when. Search and filter the history, inspect each change, export to CSV.
 
