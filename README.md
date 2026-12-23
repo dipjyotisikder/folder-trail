@@ -35,11 +35,8 @@ deleted or renamed, and when. Search and filter the history, inspect each change
 
 ## Download and run
 
-**[Download the latest release](https://github.com/dipjyotisikder/folder-trail/releases/latest)** — unzip and
-run `FolderTrail.exe`. Self-contained (no .NET install needed), Windows 10/11 x64.
-
-Not code signed, so SmartScreen will warn on first run — choose *More info → Run anyway*. `SHA256SUMS.txt` in
-the release lets you verify the download.
+**Coming soon.** The first release will be a self-contained zip for Windows 10/11 x64, with no .NET install needed.
+Until then, you can [build it from source](#build-from-source).
 
 ## Build from source
 
